@@ -1501,6 +1501,65 @@
 .footer__links a:hover {
   color: var(--site-fg);
 }
+.footer__button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--site-muted);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.footer__button:hover {
+  color: var(--site-fg);
+}
+
+/* ---------- Cookie banner ---------- */
+.consent {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 60; /* above the floating nav (50) */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+  padding: 20px 22px;
+  border: 1px solid var(--site-glass-edge);
+  border-radius: var(--radius-panel);
+  background: var(--site-raised); /* solid: page text must not show through the notice */
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.5);
+  color: var(--site-fg);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.consent a {
+  color: var(--site-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.consent__actions {
+  display: flex;
+  gap: 10px;
+}
+.consent__actions .btn {
+  flex: 1;
+  cursor: pointer;
+}
+.consent__actions .btn--ghost {
+  background: transparent; /* <button> has a default grey fill that <a> buttons don't */
+}
+.consent__actions .btn--ghost:hover {
+  background: var(--site-raised);
+}
+@media (max-width: 520px) {
+  .consent {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
 .footer__legal {
   width: 100%;
   font-size: 0.82rem;

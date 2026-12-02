@@ -5,6 +5,7 @@ import './site.css';
 import './sections.css';
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
+import { CookieConsent } from '@/components/CookieConsent';
 import { SmoothScroll } from '@/components/SmoothScroll';
 import { StructuredData } from '@/components/StructuredData';
 import { site } from '@/lib/site';
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <StructuredData />
         <SmoothScroll />
+        <CookieConsent />
         {children}
       </body>
     </html>

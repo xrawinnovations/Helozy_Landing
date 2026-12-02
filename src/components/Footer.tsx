@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { links } from '@/lib/links';
+import { CookieSettingsLink } from './CookieConsent';
 import { show } from '@/lib/sections';
 
 export function Footer() {
@@ -17,6 +18,7 @@ export function Footer() {
         <a href={links.signIn}>Sign in</a>
         <a href={links.privacy}>Privacy</a>
         <a href={links.terms}>Terms</a>
+        <CookieSettingsLink />
       </nav>
       <p className="footer__legal">© 2026 HeloZy</p>
     </footer>
