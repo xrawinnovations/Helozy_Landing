@@ -13,7 +13,7 @@ export function SectionHead({
   return (
     <div className="sec__head">
       <span className="eyebrow" data-reveal>
-        <i /> {eyebrow}
+        {eyebrow}
       </span>
       <h2 className="sec__title">{title}</h2>
       {lead && (

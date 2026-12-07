@@ -16,7 +16,7 @@ export function Founders() {
       <div className="founders" data-reveal>
         <span className="founders__ring" aria-hidden />
         <span className="eyebrow">
-          <i /> Free beta
+          Free beta
         </span>
         <h2 className="sec__title">
           We&rsquo;re looking for{' '}

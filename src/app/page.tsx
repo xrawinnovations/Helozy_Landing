@@ -16,12 +16,14 @@ import { Safety } from '@/components/Safety';
 import { Statement } from '@/components/Statement';
 import { Whiteboard } from '@/components/Whiteboard';
 import { WhyTutors } from '@/components/WhyTutors';
+import { publishedGuides } from '@/lib/guides';
 import { show } from '@/lib/sections';
 
 export default function Page() {
+  const showGuides = publishedGuides.length > 0;
   return (
     <>
-      <Nav />
+      <Nav showGuides={showGuides} />
       <main>
         <Hero />
         <Problem />
@@ -39,7 +41,7 @@ export default function Page() {
         {show.faq && <Faq />}
         <FinalCta />
       </main>
-      <Footer />
+      <Footer showGuides={showGuides} />
       {/* Last, so its scroll triggers are made after the pinned scenes above them. */}
       <Reveals />
     </>

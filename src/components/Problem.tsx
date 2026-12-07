@@ -142,7 +142,7 @@ export function Problem() {
     <section ref={ref} className="problem" id="problem">
       <div className="problem__head">
         <span className="eyebrow">
-          <i /> The problem
+          The problem
         </span>
         <h2 className="problem__title">
           You teach one <EndStop>class</EndStop>{' '}

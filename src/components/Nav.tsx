@@ -7,17 +7,28 @@ import { links } from '@/lib/links';
 import { show } from '@/lib/sections';
 import { MagneticLink } from './MagneticLink';
 
-const items = [
-  { href: '#features', label: 'Features' },
-  { href: '#whiteboard', label: 'Whiteboard', on: show.whiteboard },
-  { href: '#recordings', label: 'Recordings' },
-  { href: '#how', label: 'How it works' },
-  { href: '#safety', label: 'Safety', on: show.safety },
-  { href: '#faq', label: 'FAQ', on: show.faq },
-].filter((item) => item.on !== false);
+type NavItem = { href: string; label: string; on?: boolean; page?: boolean };
+
+/** `page` items are real pages (not home-page anchors), so `base` is not put in front of them. */
+const navItems = (showGuides: boolean): NavItem[] =>
+  [
+    { href: '#features', label: 'Features' },
+    { href: '#whiteboard', label: 'Whiteboard', on: show.whiteboard },
+    { href: '/guides', label: 'Guides', on: showGuides, page: true },
+    { href: '#how', label: 'How it works' },
+    { href: '#safety', label: 'Safety', on: show.safety },
+    { href: '#faq', label: 'FAQ', on: show.faq },
+  ].filter((item) => item.on !== false);
+
+type NavProps = {
+  /** '' on the home page (in-page anchors); '/' on other pages so anchors go back to home. */
+  base?: string;
+  /** Show the Guides link: only once at least one guide is published. */
+  showGuides?: boolean;
+};
 
 /** Floating glass pill. Turns solid after a little scroll; hides while scrolling down. */
-export function Nav() {
+export function Nav({ base = '', showGuides = false }: NavProps) {
   const ref = useRef<HTMLElement>(null);
 
   useGSAP(() => {
@@ -47,13 +58,13 @@ export function Nav() {
   return (
     <header ref={ref} className="nav">
       <nav className="nav__pill" aria-label="Main">
-        <a href="#top" className="nav__logo">
+        <a href={base ? '/' : '#top'} className="nav__logo">
           <Image src="/helozy-logo-dark-bg.svg" alt="HeloZy" width={116} height={32} priority />
         </a>
         <ul className="nav__links">
-          {items.map((item) => (
+          {navItems(showGuides).map((item) => (
             <li key={item.href}>
-              <a href={item.href}>{item.label}</a>
+              <a href={item.page ? item.href : `${base}${item.href}`}>{item.label}</a>
             </li>
           ))}
         </ul>

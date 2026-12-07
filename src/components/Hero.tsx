@@ -156,7 +156,7 @@ export function Hero() {
             </span>
           </span>
           <span className="eyebrow hero__fade">
-            <i /> The online classroom for tutors
+            The online classroom for tutors
           </span>
           <h1 className="hero__title">
             Your whole <EndStop>class</EndStop>{' '}
