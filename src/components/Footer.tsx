@@ -17,6 +17,7 @@ export function Footer({ base = '', showGuides = false }: { base?: string; showG
         <a href={`${base}#recordings`}>Recordings</a>
         {show.faq && <a href={`${base}#faq`}>FAQ</a>}
         {showGuides && <a href="/guides">Guides</a>}
+        <a href="/pricing">Pricing</a>
         <a href={links.signIn}>Sign in</a>
         <a href={links.install}>Desktop app</a>
         <a href={links.privacy}>Privacy</a>

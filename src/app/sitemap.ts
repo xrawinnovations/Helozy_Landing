@@ -13,11 +13,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'weekly',
     priority: 1,
   };
-  if (publishedGuides.length === 0) return [home];
+  const pricing: MetadataRoute.Sitemap[number] = {
+    url: `${site.url}/pricing`,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  };
+  if (publishedGuides.length === 0) return [home, pricing];
 
   const latest = publishedGuides.map((g) => g.dateModified).sort().at(-1);
   return [
     home,
+    pricing,
     { url: `${site.url}/guides`, lastModified: latest, changeFrequency: 'weekly', priority: 0.8 },
     ...publishedGuides.map((g) => ({
       url: `${site.url}/guides/${g.slug}`,
