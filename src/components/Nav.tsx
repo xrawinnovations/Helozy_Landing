@@ -16,6 +16,7 @@ const navItems = (showGuides: boolean): NavItem[] =>
     { href: '#whiteboard', label: 'Whiteboard', on: show.whiteboard },
     { href: '/guides', label: 'Guides', on: showGuides, page: true },
     { href: '#how', label: 'How it works' },
+    { href: '/pricing', label: 'Pricing', page: true },
     { href: '#safety', label: 'Safety', on: show.safety },
     { href: '#faq', label: 'FAQ', on: show.faq },
   ].filter((item) => item.on !== false);

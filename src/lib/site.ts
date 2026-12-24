@@ -14,6 +14,11 @@ export const site = {
   shareDescription:
     'Live classes, a whiteboard you can write your tute on, private recordings and automatic reminders. One link for your whole class.',
   logo: '/helozy-icon-512.png',
+  /**
+   * Where tutors ask about the Custom plan. Empty until the owner gives an address: the button on
+   * /pricing then leads to the app like the others.
+   */
+  contactEmail: '',
   /** Google Analytics 4 measurement ID (public, not a secret). Loads only after cookie consent. */
   gaId: process.env.NEXT_PUBLIC_GA_ID ?? 'G-2Y3NSPJP31',
 };
