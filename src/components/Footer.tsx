@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { links } from '@/lib/links';
 import { CookieSettingsLink } from './CookieConsent';
 import { show } from '@/lib/sections';
+import { site } from '@/lib/site';
 
 /** `base` is '' on the home page and '/' elsewhere, so the section links go back to home. */
 export function Footer({ base = '', showGuides = false }: { base?: string; showGuides?: boolean }) {
@@ -20,6 +21,7 @@ export function Footer({ base = '', showGuides = false }: { base?: string; showG
         <a href="/pricing">Pricing</a>
         <a href={links.signIn}>Sign in</a>
         <a href={links.install}>Desktop app</a>
+        <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
         <a href={links.privacy}>Privacy</a>
         <a href={links.terms}>Terms</a>
         <CookieSettingsLink />

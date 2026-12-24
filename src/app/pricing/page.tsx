@@ -4,11 +4,12 @@ import { Footer } from '@/components/Footer';
 import { Nav } from '@/components/Nav';
 import { publishedGuides } from '@/lib/guides';
 import { planRows, plans, type Plan } from '@/lib/plans';
+import { site } from '@/lib/site';
 import './pricing.css';
 
 const title = 'Pricing | HeloZy';
 const description =
-  'HeloZy plans for online tutors: Free with 4-hour classes and 10 hours of recording a month, Pro at $15 a month, and Custom for large classes.';
+  'HeloZy plans for online tutors: Free with 3-hour classes and 10 hours of recording a month, Pro at $15 a month, and Custom for large classes.';
 
 export const metadata: Metadata = {
   title,
@@ -81,6 +82,12 @@ export default function PricingPage() {
             <PlanCard key={plan.name} plan={plan} />
           ))}
         </ul>
+        <section className="pricing__contact">
+          <h2>Need a Custom plan, or have a question?</h2>
+          <p>
+            Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
+          </p>
+        </section>
         <p className="pricing__foot">
           Prices are in US dollars. Plans are for tutors: students don&rsquo;t need one to join.
         </p>
