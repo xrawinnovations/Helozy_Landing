@@ -6,6 +6,7 @@ import { useRef } from 'react';
 import { gsap, MOTION_OK, ScrollTrigger, SplitText, useGSAP, WIDE } from '@/lib/gsap';
 import { links } from '@/lib/links';
 import { EndStop } from './EndStop';
+import { GetAppButton } from './GetAppButton';
 import { HeroMockup } from './HeroMockup';
 import { MagneticLink } from './MagneticLink';
 
@@ -168,10 +169,11 @@ export function Hero() {
             <MagneticLink href={links.getStarted} className="btn btn--lime">
               Get started <span aria-hidden>→</span>
             </MagneticLink>
-            <a href="#how" className="btn btn--ghost">
-              See how it works
-            </a>
+            <GetAppButton />
           </div>
+          <p className="hero__systems hero__fade">
+            Windows, Mac, Linux, iPhone and Android. Or just use your browser.
+          </p>
         </div>
       </div>
 

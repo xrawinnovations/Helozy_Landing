@@ -8,7 +8,6 @@ import { Founders } from '@/components/Founders';
 import { Hero } from '@/components/Hero';
 import { HowItWorks } from '@/components/HowItWorks';
 import { Nav } from '@/components/Nav';
-import { Problem } from '@/components/Problem';
 import { RealInternet } from '@/components/RealInternet';
 import { Recordings } from '@/components/Recordings';
 import { Reveals } from '@/components/Reveals';
@@ -26,7 +25,6 @@ export default function Page() {
       <Nav showGuides={showGuides} />
       <main>
         <Hero />
-        <Problem />
         <Statement />
         <Features />
         {show.whiteboard && <Whiteboard />}
