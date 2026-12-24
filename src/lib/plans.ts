@@ -52,7 +52,7 @@ export const plans: Plan[] = [
     who: 'For tutors with regular weekly classes.',
     cta: { label: 'Get started', href: links.getStarted },
     featured: true,
-    values: ['4 hours', '60 hours', 'Up to 150', 'No limit', '1', true, true, true, true, '12 months', '25 GB', 'Email'],
+    values: ['5 hours', '60 hours', 'Up to 150', 'No limit', '1', true, true, true, true, '12 months', '25 GB', 'Email'],
   },
   {
     name: 'Custom',
