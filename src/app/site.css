@@ -185,6 +185,7 @@ ul {
   transform: translateY(-140%);
 }
 .nav__pill {
+  position: relative;
   pointer-events: auto;
   display: flex;
   align-items: center;
@@ -244,6 +245,12 @@ ul {
 }
 .nav__signin:hover {
   color: var(--site-fg);
+}
+
+/* Phones and small tablets: a button that opens the links under the pill */
+.nav__toggle,
+.nav__menu {
+  display: none;
 }
 
 /* ---------- Hero ---------- */
@@ -1085,6 +1092,48 @@ ul {
   .nav__actions {
     margin-left: auto;
   }
+  .nav__toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-left: -6px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--site-fg);
+    cursor: pointer;
+  }
+  .nav__toggle:hover,
+  .nav__toggle[aria-expanded='true'] {
+    background: var(--site-card);
+  }
+  .nav__menu:not([hidden]) {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    display: block;
+    padding: 8px;
+    border: 1px solid var(--site-line);
+    border-radius: var(--radius-panel);
+    background: var(--site-raised);
+    box-shadow: 0 24px 48px var(--site-bg);
+  }
+  .nav__menu a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 16px;
+    border-radius: var(--radius-field);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--site-fg);
+  }
+  .nav__menu a:hover {
+    background: var(--site-card);
+  }
 }
 
 @media (max-width: 899px) {
@@ -1143,6 +1192,13 @@ ul {
   }
   .nav__signin {
     display: none;
+  }
+  .nav__pill {
+    gap: 12px;
+    padding-left: 14px;
+  }
+  .nav__actions {
+    gap: 10px;
   }
   .mock {
     padding: 6px;
