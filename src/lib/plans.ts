@@ -42,7 +42,7 @@ export const plans: Plan[] = [
     note: 'No card needed',
     who: 'For tutors starting to teach online.',
     cta: { label: 'Get started', href: links.getStarted },
-    values: ['4 hours', '10 hours', 'Up to 50', '5', '1', false, false, false, false, '30 days', '2 GB', 'Help pages'],
+    values: ['3 hours', '10 hours', 'Up to 50', '5', '1', false, false, false, false, '30 days', '2 GB', 'Help pages'],
   },
   {
     name: 'Pro',
@@ -60,9 +60,7 @@ export const plans: Plan[] = [
     per: 'a month and up',
     note: 'Priced on what you need',
     who: 'For large classes and tuition centres.',
-    cta: site.contactEmail
-      ? { label: 'Contact us', href: `mailto:${site.contactEmail}?subject=HeloZy%20Custom%20plan` }
-      : { label: 'Get started', href: links.getStarted },
+    cta: { label: 'Contact us', href: `mailto:${site.contactEmail}?subject=HeloZy%20Custom%20plan` },
     values: ['You choose', 'You choose', '150 or more', 'No limit', 'You choose', true, true, true, true, 'You choose', 'You choose', 'Priority and setup help'],
   },
 ];
