@@ -48,6 +48,10 @@ export function FinalCta() {
           Get started <span aria-hidden>→</span>
         </MagneticLink>
       </div>
+      <p className="final__app" data-reveal>
+        Teach often? <a href={links.install}>Get the desktop app</a>. Students still join from a link,
+        with nothing to install.
+      </p>
     </section>
   );
 }

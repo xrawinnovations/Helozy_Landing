@@ -1430,6 +1430,18 @@
 .final__cta {
   margin-top: 36px;
 }
+.final__app {
+  max-width: 460px;
+  margin-top: 28px;
+  color: var(--site-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.final__app a {
+  color: var(--site-fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .orbit {
   position: absolute;
   left: 50%;

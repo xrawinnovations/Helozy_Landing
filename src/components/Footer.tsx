@@ -18,6 +18,7 @@ export function Footer({ base = '', showGuides = false }: { base?: string; showG
         {show.faq && <a href={`${base}#faq`}>FAQ</a>}
         {showGuides && <a href="/guides">Guides</a>}
         <a href={links.signIn}>Sign in</a>
+        <a href={links.install}>Desktop app</a>
         <a href={links.privacy}>Privacy</a>
         <a href={links.terms}>Terms</a>
         <CookieSettingsLink />

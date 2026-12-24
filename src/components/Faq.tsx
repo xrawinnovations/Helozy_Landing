@@ -11,6 +11,10 @@ const faqs = [
     a: 'No. They tap the link and join in Chrome, Edge, Safari or Firefox, on a laptop, tablet or phone.',
   },
   {
+    q: 'Is there a desktop app?',
+    a: 'Yes, and it’s optional. Put HeloZy on your computer with its own icon and window, or keep using your browser. Everything stays in your account either way.',
+  },
+  {
     q: 'Does it work with my WhatsApp group?',
     a: 'Yes. Share your class link there, and HeloZy prepares each reminder as a WhatsApp message you post in one tap.',
   },
